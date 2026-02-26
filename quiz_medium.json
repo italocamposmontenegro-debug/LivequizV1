@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "title": "Quiz mediano",
+    "description": "Ejemplo (5 preguntas)",
+    "language": "es",
+    "defaultQuestionTimeSec": 25
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq_single",
+      "prompt": "¿Qué ruta usa el alumno para unirse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "/join/:roomCode"
+        },
+        {
+          "id": "B",
+          "text": "/host/:roomCode"
+        },
+        {
+          "id": "C",
+          "text": "/create/:roomCode"
+        },
+        {
+          "id": "D",
+          "text": "/api/join"
+        }
+      ],
+      "correctOptionId": "A",
+      "timeLimitSec": 25
+    },
+    {
+      "id": "q2",
+      "type": "mcq_single",
+      "prompt": "¿Qué se almacena para rendimiento en el MVP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Respuestas individuales persistentes"
+        },
+        {
+          "id": "B",
+          "text": "Solo agregados por alternativa"
+        },
+        {
+          "id": "C",
+          "text": "Video de cada alumno"
+        },
+        {
+          "id": "D",
+          "text": "Audio de la sala"
+        }
+      ],
+      "correctOptionId": "B",
+      "timeLimitSec": 25
+    },
+    {
+      "id": "q3",
+      "type": "mcq_single",
+      "prompt": "¿Qué tecnología permite WS en Cloudflare para estado por sala?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Durable Objects"
+        },
+        {
+          "id": "B",
+          "text": "GitHub Actions"
+        },
+        {
+          "id": "C",
+          "text": "Git Submodules"
+        },
+        {
+          "id": "D",
+          "text": "Vercel Edge (obligatorio)"
+        }
+      ],
+      "correctOptionId": "A",
+      "timeLimitSec": 25
+    },
+    {
+      "id": "q4",
+      "type": "mcq_single",
+      "prompt": "Seguridad mínima: ¿qué se evita?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Listado público de salas"
+        },
+        {
+          "id": "B",
+          "text": "Uso de QR"
+        },
+        {
+          "id": "C",
+          "text": "Uso de React"
+        },
+        {
+          "id": "D",
+          "text": "Uso de TypeScript"
+        }
+      ],
+      "correctOptionId": "A",
+      "timeLimitSec": 25
+    },
+    {
+      "id": "q5",
+      "type": "mcq_single",
+      "prompt": "¿Qué condición define que el alumno pueda responder?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fase lobby"
+        },
+        {
+          "id": "B",
+          "text": "Fase running y no haber enviado"
+        },
+        {
+          "id": "C",
+          "text": "Que el host esté desconectado"
+        },
+        {
+          "id": "D",
+          "text": "Que la pregunta no tenga alternativas"
+        }
+      ],
+      "correctOptionId": "B",
+      "timeLimitSec": 25
+    }
+  ]
+}

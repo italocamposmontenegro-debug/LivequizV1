@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "Quiz corto",
+    "description": "Ejemplo mínimo (2 preguntas)",
+    "language": "es",
+    "defaultQuestionTimeSec": 20
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq_single",
+      "prompt": "¿Qué elemento es obligatorio para acciones del host?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nombre del alumno"
+        },
+        {
+          "id": "B",
+          "text": "hostToken"
+        },
+        {
+          "id": "C",
+          "text": "Correo"
+        },
+        {
+          "id": "D",
+          "text": "RUT"
+        }
+      ],
+      "correctOptionId": "B",
+      "timeLimitSec": 20,
+      "shuffleOptions": false
+    },
+    {
+      "id": "q2",
+      "type": "mcq_single",
+      "prompt": "¿Dónde se despliega el frontend?",
+      "options": [
+        {
+          "id": "A",
+          "text": "GitHub Pages"
+        },
+        {
+          "id": "B",
+          "text": "Cloudflare Pages (obligatorio)"
+        },
+        {
+          "id": "C",
+          "text": "Un servidor propio con Docker (obligatorio)"
+        },
+        {
+          "id": "D",
+          "text": "No se puede desplegar"
+        }
+      ],
+      "correctOptionId": "A",
+      "timeLimitSec": 20
+    }
+  ]
+}
